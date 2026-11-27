@@ -1,0 +1,12 @@
+backend:
+powershell 1:
+
+cd C:\Users\rvspa\Documents\GitHub\Szakdolgozat\backend
+.\venv\Scripts\Activate.ps1
+python manage.py runserver
+
+frontend:
+powershell 2:
+
+cd C:\Users\rvspa\Documents\GitHub\Szakdolgozat\frontend
+npm start
